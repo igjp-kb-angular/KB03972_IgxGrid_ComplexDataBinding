@@ -1,0 +1,15 @@
+<div class="grid-wrapper">
+  <igx-grid #grid1 [data]="data" height="400px" width="100%" [autoGenerate]="false">
+    <igx-column field="Code" header="地域コード"></igx-column>
+    <igx-column field="Prefecture" header="都道府県名"></igx-column>
+    <igx-column field="Population.Total" header="人口(総数)" dataType="number"></igx-column>
+    <igx-column field="Population.Men" header="人口(男)" dataType="number"></igx-column>
+    <igx-column field="Population.Female" header="人口(女)" dataType="number"></igx-column>
+  </igx-grid>
+</div>
+<div>
+  <p>
+    総務省2015年国勢調査のデータより<br />
+    https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00200521&tstat=000001080615&cycle=0&tclass1=000001089055&tclass2=000001089056
+  </p>
+</div>
